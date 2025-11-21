@@ -34,12 +34,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bmdonnell/dexcom-share-client.git"
+    "url": "https://github.com/BrandonDonnellDesign/Dexcom-Share.git"
   },
   "bugs": {
-    "url": "https://github.com/bmdonnell/dexcom-share-client/issues"
+    "url": "https://github.com/BrandonDonnellDesign/Dexcom-Share/issues"
   },
-  "homepage": "https://github.com/bmdonnell/dexcom-share-client#readme",
+  "homepage": "https://github.com/BrandonDonnellDesign/Dexcom-Share#readme",
   "engines": {
     "node": ">=16.0.0"
   },
