@@ -1,0 +1,37 @@
+# Source files (compiled versions in dist/)
+src/
+*.ts
+!*.d.ts
+
+# Development files
+tsconfig.json
+examples.ts
+CODE_REVIEW.md
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+test/
+tests/
+*.test.ts
+*.spec.ts
+
+# Misc
+.env
+.env.local
